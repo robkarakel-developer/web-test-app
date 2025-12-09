@@ -1,0 +1,128 @@
+@media (max-width: 1440px) {
+    .title-text-box h1 {
+        font-size: 70px;
+    }
+
+}
+
+
+
+
+
+
+@media (max-width: 1200px) {
+    .content {
+        width: 90%;
+    }
+
+    .title-text-box h1 {
+        font-size: 55px;
+    }
+}
+
+
+
+@media (max-width: 992px) {
+    .main {
+        min-height: 700px;
+    }
+
+    .decor-circl {
+        width: 150px;
+        height: 150px;
+        border: 20px solid rgb(50, 80, 180);
+        top: 10%;
+        left: 20px;
+    }
+
+    .content-title {
+        margin: 0 0 15px;
+    }
+
+    .content {
+        padding: 20px;
+        width: 100%;
+    }
+
+    .title-text-box h1 {
+        font-size: 55px;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .decor {
+        width: 85%;
+    }
+
+    .decor-circl {
+        width: 150px;
+        height: 150px;
+        border: 20px solid rgb(255, 255, 255);
+        top: 15%;
+        left: 20%;
+    }
+
+    .content {
+        padding: 5px;
+        width: 100%;
+        position: static;
+        transform: translate(0);
+        z-index: 999;
+    }
+
+
+    .widget-item {
+        max-width: 100%;
+        flex: 1 1 100%;
+        padding: 10px;
+    }
+}
+
+
+
+
+
+@media (max-width: 576px) {
+    .decor-circl{
+        display: none;
+    }
+    .title-text-box {
+        width: 50%;
+    }
+
+    .title-text-box h1 {
+        font-size: 34px;
+    }
+
+    .widget-item .text-contnt strong {
+        font-size: 27px;
+    }
+
+    .widget-item .text-contnt p {
+        font-size: 17px;
+        margin: 10px 0 0;
+    }
+}
+
+
+
+@media (max-width: 425px) {
+    .title-text-box {
+        width: 75%;
+    }
+
+    .title-text-box h1 {
+        font-size: 34px;
+    }
+
+    .widget-item .text-contnt strong {
+        font-size: 24px;
+    }
+
+    .widget-item .text-contnt p {
+        font-size: 13px;
+        margin: 10px 0 0;
+    }
+}
